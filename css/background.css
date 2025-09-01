@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    background-image:url("../assets/burger.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    /* background shorthand 
+        background-color
+        background-image
+        background-repeat
+        background-attachment
+        background-position
+        */
+
+    background-image:blue url("../assets/burger.jpg") no-repeat fixed top;
+}

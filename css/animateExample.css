@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    position: relative;
+    width: 200px; /* Adjust as needed */
+    height: 200px; /* Adjust as needed */
+    border-bottom: 2px solid #333; /* Represents the ground */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Align ball to the bottom initially */
+}
+
+.ball {
+    width: 50px;
+    height: 50px;
+    background-color: #ff5722;
+    border-radius: 50%;
+    position: absolute;
+    animation: bounce 1s infinite alternate cubic-bezier(.5, 0.05, 1, .5);
+    /* 'cubic-bezier' for smooth, realistic bounce */
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0); /* Start at the bottom */
+    }
+    to {
+        transform: translateY(-150px); /* Move upwards */
+    }
+}
